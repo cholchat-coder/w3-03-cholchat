@@ -9,7 +9,7 @@ export default function App(){
     return(
         <View  style={styles.container}>
             <Text style={styles.mainTitle}>หน้าเเรก</Text>
-            <Button  title="ไปหน้าที่ 2 " onPress={() => router .navigate ('/square')}/>
+            <Button  title="ไปหน้าคำนวณพื้นที่สี่เหลี่ยม " onPress={() => router .navigate ('/square')}/>
         </View>
     )
 } 
